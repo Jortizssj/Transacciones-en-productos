@@ -1,0 +1,42 @@
+D:\JuanJo\Transacciones de productos\Transacciones de productos\obj\Debug\Transacciones de productos.csproj.AssemblyReference.cache
+D:\JuanJo\Transacciones de productos\Transacciones de productos\obj\Debug\Transacciones_de_productos.Productos.resources
+D:\JuanJo\Transacciones de productos\Transacciones de productos\obj\Debug\Transacciones_de_productos.Properties.Resources.resources
+D:\JuanJo\Transacciones de productos\Transacciones de productos\obj\Debug\Transacciones de productos.csproj.GenerateResource.cache
+D:\JuanJo\Transacciones de productos\Transacciones de productos\obj\Debug\Transacciones de productos.csproj.CoreCompileInputs.cache
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\Transacciones de productos.exe.config
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\Transacciones de productos.exe
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\Transacciones de productos.pdb
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\BouncyCastle.Cryptography.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\Google.Protobuf.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\K4os.Compression.LZ4.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\K4os.Hash.xxHash.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\MySql.Data.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\System.Buffers.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\System.IO.Pipelines.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\System.Memory.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\System.Numerics.Vectors.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\ZstdSharp.dll
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\BouncyCastle.Cryptography.xml
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\Google.Protobuf.pdb
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\Google.Protobuf.xml
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\K4os.Compression.LZ4.xml
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\K4os.Compression.LZ4.Streams.xml
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\K4os.Hash.xxHash.xml
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\MySql.Data.xml
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\System.Buffers.xml
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\System.IO.Pipelines.xml
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\System.Memory.xml
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\System.Numerics.Vectors.xml
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\JuanJo\Transacciones de productos\Transacciones de productos\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\JuanJo\Transacciones de productos\Transacciones de productos\obj\Debug\Transacc.440C1A15.Up2Date
+D:\JuanJo\Transacciones de productos\Transacciones de productos\obj\Debug\Transacciones de productos.exe
+D:\JuanJo\Transacciones de productos\Transacciones de productos\obj\Debug\Transacciones de productos.pdb
+D:\JuanJo\Transacciones de productos\Transacciones de productos\obj\Debug\Transacciones de productos.exe.config
